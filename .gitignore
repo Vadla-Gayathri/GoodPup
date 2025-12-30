@@ -1,6 +1,14 @@
+# Python
 venv/
-backend/venv/
 __pycache__/
 *.pyc
-.env
-goodpup.db
+
+# Database
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
