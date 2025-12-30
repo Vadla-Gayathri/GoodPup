@@ -1,0 +1,490 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================= GLOBAL BACKGROUND (ONLY PLACE) ================= */
+html {
+  min-height: 100%;
+  background-image: url("bg-paws1.jpg");
+  background-repeat: repeat;
+  background-position: center;
+}
+
+/* ================= BODY ================= */
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: #2c2c2c;
+}
+
+/* ================= AUTH (LOGIN / REGISTER) ================= */
+.auth-box {
+  width: 360px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px 30px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  margin: auto;
+  margin-top: 120px;
+}
+
+.auth-box h2 {
+  font-size: 26px;
+  color: #3b5bfd;
+  margin-bottom: 8px;
+}
+
+.auth-box p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #dbe3ff;
+  background: #eef4ff;
+  font-size: 14px;
+  outline: none;
+}
+
+/* ================= BUTTONS ================= */
+button,
+.btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg, #6c7cff, #8a7cff);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 16px 30px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  z-index: 100;
+}
+
+/* ================= LANDING PAGE ================= */
+.hero-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 50px 60px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.08);
+  max-width: 420px;
+  width: 100%;
+}
+
+.logo {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero-card h1 {
+  font-size: 36px;
+  color: #3b5bfd;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* ================= DASHBOARD ================= */
+.grid {
+  margin: 140px auto;
+  width: 90%;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+/* ================= PREDICT ================= */
+.predict-wrapper {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.predict-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.preview-img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+  margin: 15px 0;
+  border-radius: 12px;
+  display: none;
+}
+/* ===== DASHBOARD CARD CONTENT ===== */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card-icon {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+
+  object-fit: contain;   /* ✅ NO CROPPING */
+  border-radius: 18px;
+
+  margin-bottom: 16px;
+  padding: 10px;
+
+  background: #f4f7ff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+/* ===== CARD TEXT REFINEMENT ===== */
+
+.card h3 {
+  margin-top: 8px;
+  margin-bottom: 6px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #3b3bf3;
+  text-decoration: none;
+}
+
+.card h3 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin: 0;
+  max-width: 220px;
+}
+
+/* Remove default underline look */
+.card a {
+  text-decoration: none;
+}
+
+/* Subtle hover effect for title */
+.card:hover h3 {
+  color: #1f3cff;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #3b5bfd;
+}
+
+.card-desc {
+  font-size: 14px;
+  color: #6b7280;
+}
+.grid {
+  margin: 140px auto;
+  width: 90%;
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+/* ================= DASHBOARD LAYOUT ================= */
+
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  background: rgba(255,255,255,0.95);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  z-index: 1000;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 600;
+  color: #3b5bfd;
+}
+
+.top-bar a {
+  text-decoration: none;
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+/* ===== HERO ===== */
+.dashboard-hero {
+  margin-top: 100px;
+  text-align: center;
+}
+
+.dashboard-logo {
+  width: 140px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.dashboard-hero h1 {
+  font-size: 34px;
+  color: #3b5bfd;
+}
+
+.dashboard-hero p {
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+/* ===== GRID ===== */
+.dashboard-grid {
+  margin: 50px auto 80px;
+  width: 90%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* ===== CARDS ===== */
+.dash-card {
+  background: rgba(255,255,255,0.95);
+  border-radius: 18px;
+  padding: 30px;
+  text-decoration: none;
+  color: #2c2c2c;
+  box-shadow: 0 14px 35px rgba(0,0,0,0.08);
+  transition: all 0.25s ease;
+}
+
+.dash-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 55px rgba(0,0,0,0.15);
+}
+
+.dash-card .icon {
+  font-size: 36px;
+}
+
+.dash-card h3 {
+  margin-top: 15px;
+  color: #3b5bfd;
+}
+
+.dash-card p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #6b7280;
+}
+/* NAVBAR LOGO */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo {
+  height: 42px;
+  width: auto;
+}
+
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 14px 30px;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  z-index: 100;
+}
+/* ===== DASHBOARD HERO ===== */
+.hero-dashboard {
+  margin-top: 120px;
+  text-align: center;
+}
+
+.dashboard-logo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.18);
+}
+
+.hero-dashboard h1 {
+  font-size: 36px;
+  color: #3b5bfd;
+  margin-bottom: 8px;
+}
+
+.hero-dashboard p {
+  font-size: 16px;
+  color: #6b7280;
+}
+.dashboard-logo:hover {
+  transform: scale(1.08);
+  transition: transform 0.3s ease;
+}
+/* ================= TOP HEADER ================= */
+.top-header {
+  width: 100%;
+  height: 70px;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 200;
+}
+
+/* LEFT SIDE */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f3cff;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1f3cff;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #6c7cff, #8a7cff);
+  color: white !important;
+}
+body {
+  padding-top: 90px;
+}
+/* NAV LEFT ALIGNMENT */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* HERO LOGO */
+.dashboard-logo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+/* Back navigation */
+.top-back {
+  position: fixed;
+  top: 90px;
+  left: 30px;
+  z-index: 300;
+}
+
+.top-back a {
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 600;
+  color: #4f46e5;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 8px 14px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.top-back a:hover {
+  background: #eef2ff;
+}
