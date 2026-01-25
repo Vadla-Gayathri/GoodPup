@@ -2,40 +2,54 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Predict | GoodPup</title>
+  <title>Predict Breed | GoodPup</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-<!-- Back to Dashboard -->
+<body class="bg">
+
+<header class="dashboard-header">
+  <div class="nav-left">
+    🐾 <span class="brand-name">GoodPup</span>
+  </div>
+  <nav class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="predict.html" class="active">Predict</a>
+    <a href="breed.html">Breed Info</a>
+    <a href="history.html">Prediction History</a>
+    <a href="chatbot.html">AI Chatbot</a>
+    <a href="shop.html">Pet Shopping</a>
+    <a href="maps.html">Pet Maps</a>
+  </nav>
+</header>
+
+<!-- ✅ FIXED BACK BUTTON -->
 <div class="top-back">
   <a href="dashboard.html">← Back to Dashboard</a>
 </div>
 
-<div class="predict-wrapper">
-  <div class="predict-card">
-
+<main class="page-wrapper">
+  <div class="card">
     <h2>Upload Dog Image</h2>
 
-    <!-- Upload -->
     <input
       type="file"
       id="imageInput"
       accept="image/*"
+      class="input"
       onchange="previewImage()"
     >
 
-    <!-- Image Preview -->
-    <img id="imagePreview" class="preview-img">
+    <img
+      id="imagePreview"
+      class="preview-img"
+      alt="Uploaded dog image"
+    >
 
-    <!-- Predict -->
-    <button onclick="predict()">Predict</button>
-
-    <!-- Result -->
-    <p id="result"></p>
-
+    <button id="predictBtn" class="btn-primary">Predict</button>
+    <p id="result" class="result-text"></p>
   </div>
-</div>
+</main>
 
-<script src="js/app.js"></script>
+<script src="js/predict.js"></script>
 </body>
 </html>

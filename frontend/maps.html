@@ -3,43 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <title>Pet Maps | GoodPup</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    #map {
+      height: calc(100vh - 140px);
+      width: 100%;
+      border-radius: 16px;
+    }
+
+    .map-search {
+      display: flex;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .map-search input {
+      flex: 1;
+      padding: 14px 18px;
+      border-radius: 30px;
+      border: none;
+      font-size: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    }
+
+    .map-search button {
+      padding: 14px 22px;
+      border-radius: 30px;
+      border: none;
+      background: #6c7cff;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
 </head>
 
 <body class="bg">
 
-<nav class="top-bar">
+<header class="top-header">
   <div class="nav-left">
-    <img src="images/logo.png" class="nav-logo" alt="GoodPup Logo">
-    <span class="brand">GoodPup</span>
-  </div>
-  <a href="dashboard.html">⬅ Dashboard</a>
-</nav>
-
-<section class="dashboard-hero">
-  <h1>📍 Pet Maps</h1>
-  <p>Find nearby vets, pet shops & shelters</p>
-</section>
-
-<section class="dashboard-grid">
-  <div class="dash-card">
-    <span class="icon">🏥</span>
-    <h3>Veterinary Clinics</h3>
-    <p>Nearby animal hospitals</p>
+    <img src="images/logo.png" class="nav-logo">
+    <span class="brand-name">GoodPup</span>
   </div>
 
-  <div class="dash-card">
-    <span class="icon">🏪</span>
-    <h3>Pet Stores</h3>
-    <p>Food, toys & grooming centers</p>
+  <nav class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="predict.html">Predict</a>
+    <a href="breed.html">Breed Info</a>
+    <a href="history.html">Prediction History</a>
+    <a href="chatbot.html">AI Chatbot</a>
+    <a href="shop.html">Pet Shopping</a>
+    <a href="maps.html" class="active">Pet Maps</a>
+  </nav>
+</header>
+
+<div class="shop-page">
+
+  <a href="dashboard.html" class="back-btn">← Back to Dashboard</a>
+
+  <h1 style="margin: 20px 0; color:#1f3cff;">📍 Pet Maps</h1>
+  <p>Find nearby vets, pet stores & shelters around you</p>
+
+  <div class="map-search">
+    <input id="searchInput" placeholder="Search: vets, pet stores, animal shelters">
+    <button onclick="searchPlaces()">Search</button>
   </div>
 
-  <div class="dash-card">
-    <span class="icon">🏠</span>
-    <h3>Animal Shelters</h3>
-    <p>Adoption & rescue centers</p>
-  </div>
-</section>
+  <div id="map"></div>
+
+</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/maps.js"></script>
 
 </body>
 </html>

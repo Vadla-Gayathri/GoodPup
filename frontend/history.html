@@ -1,23 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>History | GoodPup</title>
+  <meta charset="UTF-8">
+  <title>Prediction History | GoodPup</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="bg">
 
-<nav>
-  <a href="dashboard.html">⬅ Dashboard</a>
-</nav>
+<header class="dashboard-header">
+  <div class="nav-left">
+    🐾 <span class="brand-name">GoodPup</span>
+  </div>
+  <nav class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="predict.html">Predict</a>
+    <a href="breed.html">Breed Info</a>
+    <a href="history.html" class="active">Prediction History</a>
+    <a href="chatbot.html">AI Chatbot</a>
+    <a href="shop.html">Pet Shopping</a>
+    <a href="maps.html">Pet Maps</a>
+  </nav>
+</header>
 
-<div class="container">
-  <h2>Prediction History</h2>
-  <ul>
-    <li>Golden Retriever – 92%</li>
-    <li>Beagle – 88%</li>
-  </ul>
+<!-- ✅ FIXED BACK BUTTON -->
+<div class="top-back">
+  <a href="dashboard.html">← Back to Dashboard</a>
 </div>
 
+<main class="page-wrapper">
+  <div class="card">
+    <h2>Prediction History</h2>
+    <ul id="historyList" class="history-list"></ul>
+    <p id="emptyMsg" style="display:none;">No predictions yet 🐶</p>
+  </div>
+</main>
+
+<script src="js/history.js"></script>
 </body>
 </html>
-

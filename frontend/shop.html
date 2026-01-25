@@ -8,39 +8,142 @@
 
 <body class="bg">
 
-<!-- TOP NAV -->
-<nav class="top-bar">
+<!-- ===== HEADER ===== -->
+<header class="top-header">
   <div class="nav-left">
-    <img src="images/logo.png" class="nav-logo" alt="GoodPup Logo">
-    <span class="brand">GoodPup</span>
-  </div>
-  <a href="dashboard.html">⬅ Dashboard</a>
-</nav>
-
-<section class="dashboard-hero">
-  <h1>🛒 Pet Shopping</h1>
-  <p>Buy food, toys & accessories for your dog</p>
-</section>
-
-<section class="dashboard-grid">
-  <div class="dash-card">
-    <span class="icon">🥣</span>
-    <h3>Dog Food</h3>
-    <p>Nutritious food for all breeds</p>
+    <img src="images/logo.png" class="nav-logo">
+    <span class="brand-name">GoodPup</span>
   </div>
 
-  <div class="dash-card">
-    <span class="icon">🦴</span>
-    <h3>Toys & Treats</h3>
-    <p>Fun toys & healthy treats</p>
+  <nav class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="predict.html">Predict</a>
+    <a href="breed.html">Breed Info</a>
+    <a href="history.html">Prediction History</a>
+    <a href="chatbot.html">AI Chatbot</a>
+    <a href="shop.html" class="active">Pet Shopping</a>
+    <a href="maps.html">Pet Maps</a>
+  </nav>
+</header>
+
+<!-- ===== SHOP PAGE ===== -->
+<div class="shop-page">
+
+  <!-- Top row -->
+  <div class="shop-top">
+    <a href="dashboard.html" class="back-btn">← Back to Dashboard</a>
+    <input class="shop-search" placeholder="Search for dog food, toys, treats...">
   </div>
 
-  <div class="dash-card">
-    <span class="icon">🦮</span>
-    <h3>Accessories</h3>
-    <p>Leashes, collars & grooming</p>
-  </div>
-</section>
+  <div class="shop-layout">
 
+    <!-- ===== CATEGORY SIDEBAR ===== -->
+    <aside class="shop-sidebar">
+      <h3>Categories</h3>
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="dog-food">Dog Food</button>
+      <button data-filter="toys">Toys</button>
+      <button data-filter="treats">Treats</button>
+      <button data-filter="accessories">Accessories</button>
+    </aside>
+
+    <!-- ===== PRODUCTS ===== -->
+    <section class="shop-products">
+
+      <!-- DOG FOOD -->
+      <div class="shop-card" data-category="dog-food">
+        <img src="images/Royal Canin Adult.png">
+        <h4>Royal Canin Adult</h4>
+        <p class="price">₹2,499</p>
+        <button onclick="addToCart('Royal Canin Adult', 2499)">Add to Cart</button>
+      </div>
+
+      <div class="shop-card" data-category="dog-food">
+        <img src="images/Pedigree Puppy.png">
+        <h4>Pedigree Puppy</h4>
+        <p class="price">₹1,899</p>
+        <button onclick="addToCart('Pedigree Puppy', 1899)">Add to Cart</button>
+      </div>
+
+      <div class="shop-card" data-category="dog-food">
+        <img src="images/Drools Chicken.png">
+        <h4>Drools Chicken</h4>
+        <p class="price">₹1,499</p>
+        <button onclick="addToCart('Drools Chicken', 1499)">Add to Cart</button>
+      </div>
+
+      <!-- TOYS -->
+      <div class="shop-card" data-category="toys">
+        <img src="images/Rubber Chew Toy.png">
+        <h4>Rubber Chew Toy</h4>
+        <p class="price">₹299</p>
+        <button onclick="addToCart('Rubber Chew Toy', 299)">Add to Cart</button>
+      </div>
+
+      <div class="shop-card" data-category="toys">
+        <img src="images/Squeaky Bone.png">
+        <h4>Squeaky Bone</h4>
+        <p class="price">₹199</p>
+        <button onclick="addToCart('Squeaky Bone', 199)">Add to Cart</button>
+      </div>
+
+      <!-- TREATS -->
+      <div class="shop-card" data-category="treats">
+        <img src="images/Chicken Bites.png">
+        <h4>Chicken Bites</h4>
+        <p class="price">₹299</p>
+        <button onclick="addToCart('Chicken Bites', 299)">Add to Cart</button>
+      </div>
+
+      <!-- ACCESSORIES -->
+      <div class="shop-card" data-category="accessories">
+        <img src="images/Dog Collar.png">
+        <h4>Dog Collar</h4>
+        <p class="price">₹199</p>
+        <button onclick="addToCart('Dog Collar', 199)">Add to Cart</button>
+      </div>
+
+    </section>
+
+    <!-- ===== CART (RIGHT SIDE) ===== -->
+    <aside class="shop-sidebar cart-box">
+      <h3>🛒 Your Cart</h3>
+
+      <ul id="cartItems" class="cart-items"></ul>
+
+      <p class="cart-total">
+        Total: <span id="cartTotal">₹0</span>
+      </p>
+
+      <button
+        id="checkoutBtn"
+        class="primary-btn"
+        onclick="checkout()"
+        disabled
+      >
+        Checkout
+      </button>
+    </aside>
+
+  </div>
+</div>
+
+<!-- =============== CHECKOUT MODAL =============== -->
+<div id="checkoutModal" class="modal-overlay">
+  <div class="modal-box">
+    <h2>🛒 Order Summary</h2>
+
+    <ul id="modalItems" class="modal-items"></ul>
+
+    <p class="modal-total">Total: <span id="modalTotal">₹0</span></p>
+
+    <div class="modal-actions">
+      <button class="modal-btn cancel" onclick="closeModal()">Cancel</button>
+      <button class="modal-btn confirm" onclick="confirmOrder()">Confirm Order!</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/shop.js"></script>
 </body>
 </html>

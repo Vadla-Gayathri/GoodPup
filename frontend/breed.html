@@ -1,19 +1,46 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <title>Breed Info | GoodPup</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="bg">
 
-<nav>
-  <a href="dashboard.html">⬅ Dashboard</a>
-</nav>
+<header class="dashboard-header">
+  <div class="nav-left">
+    🐾 <span class="brand-name">GoodPup</span>
+  </div>
+  <nav class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="predict.html">Predict</a>
+    <a href="breed.html" class="active">Breed Info</a>
+    <a href="history.html">Prediction History</a>
+    <a href="chatbot.html">AI Chatbot</a>
+    <a href="shop.html">Pet Shopping</a>
+    <a href="maps.html">Pet Maps</a>
+  </nav>
+</header>
 
-<div class="container">
-  <h2>Breed Information</h2>
-  <p>Breed details will be shown here after prediction.</p>
+<!-- ✅ FIXED BACK BUTTON -->
+<div class="top-back">
+  <a href="dashboard.html">← Back to Dashboard</a>
 </div>
 
+<main class="page-wrapper">
+  <div class="card">
+    <h2>Breed Information</h2>
+
+    <input id="breedInput" class="input" placeholder="e.g. golden retriever">
+    <button id="searchBtn" class="btn-primary">Search</button>
+
+    <h3 class="section-title">Recently Predicted</h3>
+    <select id="recentDropdown" class="input"></select>
+
+    <div id="breedDetails" class="result-box"></div>
+  </div>
+</main>
+
+<script src="js/breed.js"></script>
 </body>
 </html>
