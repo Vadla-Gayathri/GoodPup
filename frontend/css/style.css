@@ -1695,3 +1695,28 @@ body {
 .grid a.card p {
     text-decoration: none !important;
 }
+/* ===== DASHBOARD LOGOUT BUTTON ===== */
+
+.nav-right .nav-btn {
+  width: auto;
+  margin-top: 0;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #6c7cff, #8a7cff);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nav-right .nav-btn:hover {
+  transform: translateY(-3px);
+}
+
+.nav-right span {
+  color: #4f46e5;
+  font-size: 17px;
+  font-weight: 600;
+}

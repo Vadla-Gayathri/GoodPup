@@ -8,7 +8,7 @@ function sendMessage() {
   appendMessage("You", message);
   input.value = "";
 
-  fetch("https://goodpup-ov4g.onrender.com/chat", {
+  fetch("https://goodpup-backend.onrender.com/chat", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ message })

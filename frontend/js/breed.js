@@ -24,7 +24,7 @@ document.getElementById("recentDropdown").addEventListener("change", (e) => {
 
 /* ---------- FETCH BREED INFO ---------- */
 function fetchBreed(breedKey) {
-  fetch(`https://goodpup-ov4g.onrender.com/breed/${breedKey}`)
+  fetch(`https://goodpup-backend.onrender.com/breed/${breedKey}`)
     .then(res => res.json())
     .then(data => {
       if (data.error) {

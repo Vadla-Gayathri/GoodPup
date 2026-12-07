@@ -15,10 +15,7 @@
     <span class="brand-name">GoodPup</span>
   </div>
 
-  <div class="nav-right">
-    <a href="login.html">Login</a>
-    <a href="register.html" class="nav-btn">Sign up</a>
-  </div>
+  <div class="nav-right" id="navRight"></div>
 </header>
 
 <!-- ================= HERO / WELCOME ================= -->
@@ -74,6 +71,27 @@
   </a>
 
 </div>
+
+<script>
+const navRight = document.getElementById("navRight");
+
+if (localStorage.getItem("loggedIn") === "true") {
+  navRight.innerHTML = `
+    <span>Welcome!</span>
+    <button onclick="logout()" class="nav-btn">Logout</button>
+  `;
+} else {
+  navRight.innerHTML = `
+    <a href="login.html">Login</a>
+    <a href="register.html" class="nav-btn">Sign up</a>
+  `;
+}
+
+function logout() {
+  localStorage.removeItem("loggedIn");
+  window.location.href = "login.html";
+}
+</script>
 
 </body>
 </html>

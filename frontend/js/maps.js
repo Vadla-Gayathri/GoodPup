@@ -28,7 +28,7 @@ function searchPlaces() {
     const { latitude, longitude } = pos.coords;
 
     fetch(
-      `https://goodpup-ov4g.onrender.com/api/places?lat=${latitude}&lon=${longitude}&query=${query}`
+      `https://goodpup-backend.onrender.com/api/places?lat=${latitude}&lon=${longitude}&query=${query}`
     )
       .then(res => res.json())
       .then(data => {

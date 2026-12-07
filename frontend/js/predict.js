@@ -30,7 +30,7 @@ async function predict() {
   formData.append("image", input.files[0]);
 
   try {
-    const response = await fetch("https://goodpup-ov4g.onrender.com/predict", {
+    const response = await fetch("https://goodpup-backend.onrender.com/predict", {
       method: "POST",
       body: formData
     });
