@@ -8,7 +8,7 @@ function sendMessage() {
   appendMessage("You", message);
   input.value = "";
 
-  fetch("http://127.0.0.1:5000/chat", {
+  fetch("https://goodpup-ov4g.onrender.com/chat", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ message })
@@ -30,3 +30,4 @@ function appendMessage(sender, text) {
   chatBox.appendChild(div);
   chatBox.scrollTop = chatBox.scrollHeight;
 }
+

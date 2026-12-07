@@ -24,7 +24,7 @@ document.getElementById("recentDropdown").addEventListener("change", (e) => {
 
 /* ---------- FETCH BREED INFO ---------- */
 function fetchBreed(breedKey) {
-  fetch(`http://127.0.0.1:5000/breed/${breedKey}`)
+  fetch(`https://goodpup-ov4g.onrender.com/breed/${breedKey}`)
     .then(res => res.json())
     .then(data => {
       if (data.error) {
@@ -88,3 +88,4 @@ if (selected) {
   document.getElementById("breedInput").value = selected.replace("_", " ");
   localStorage.removeItem("selectedBreed");
 }
+

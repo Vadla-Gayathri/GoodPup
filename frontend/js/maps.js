@@ -28,7 +28,7 @@ function searchPlaces() {
     const { latitude, longitude } = pos.coords;
 
     fetch(
-      `http://127.0.0.1:5000/api/places?lat=${latitude}&lon=${longitude}&query=${query}`
+      `https://goodpup-ov4g.onrender.com/api/places?lat=${latitude}&lon=${longitude}&query=${query}`
     )
       .then(res => res.json())
       .then(data => {
@@ -57,3 +57,4 @@ function searchPlaces() {
 navigator.geolocation.getCurrentPosition(pos => {
   initMap(pos.coords.latitude, pos.coords.longitude);
 });
+

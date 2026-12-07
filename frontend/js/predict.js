@@ -30,7 +30,7 @@ async function predict() {
   formData.append("image", input.files[0]);
 
   try {
-    const response = await fetch("http://127.0.0.1:5000/predict", {
+    const response = await fetch("https://goodpup-ov4g.onrender.com/predict", {
       method: "POST",
       body: formData
     });
@@ -62,3 +62,4 @@ localStorage.setItem("recentPredictedBreeds", JSON.stringify(history));
     result.innerText = "❌ Frontend error (check console)";
   }
 }
+
