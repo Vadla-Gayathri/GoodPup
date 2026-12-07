@@ -5,3 +5,4 @@ numpy==1.26.4
 Pillow==11.1.0
 gunicorn
 requests
+pillow-avif-plugin
