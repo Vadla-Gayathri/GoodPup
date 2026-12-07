@@ -27,8 +27,13 @@ async function predict() {
   result.innerText = "Predicting...";
 
   const formData = new FormData();
-  formData.append("image", input.files[0]);
+formData.append("image", input.files[0]);
 
+// ADD THESE LINES HERE
+console.log("Selected file:", input.files[0]);
+console.log("File name:", input.files[0].name);
+console.log("File type:", input.files[0].type);
+console.log("File size:", input.files[0].size);
   try {
     const response = await fetch("https://goodpup-backend.onrender.com/predict", {
       method: "POST",
